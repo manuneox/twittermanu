@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>twittermanu | Premium Social App</title>
+    <meta name="description" content="Una experiencia social minimalista y premium.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Supabase CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- El contenido se cargará dinámicamente aquí -->
+        <header class="glass-header">
+            <h1 id="logo">twittermanu</h1>
+            <nav id="nav-links">
+                <a href="#" id="link-feed" class="active">Feed</a>
+                <a href="#new" id="link-new">Nuevo Post</a>
+            </nav>
+        </header>
+
+        <main id="view-container">
+            <!-- Aquí inyectamos el Feed o el Formulario -->
+            <div id="loader" class="loader"></div>
+        </main>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
